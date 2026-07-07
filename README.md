@@ -17,6 +17,36 @@ Amber Lounge is a modern luxury lifestyle website for a Vietnamese premium cryst
 - **Icons:** React Icons
 - **Image Optimization:** next/image
 
+## Features Implemented
+
+✅ **Homepage**
+- Full-screen hero with animated floating lights
+- About section with editorial layout
+- Collection grid with five crystal elements
+- Smooth scroll experience
+
+✅ **Element Pages** (Kim, Moc, Thuy, Hoa, Tho)
+- Custom hero for each element
+- Story section with element narrative
+- Mood display (4 moods per element)
+- Fragrance notes with visual indicators
+- Daily reminder quote
+- Interactive journal with local storage
+- Spotify playlist embed
+- Related collection links
+
+✅ **Components**
+- Navbar with blur effect on scroll
+- Footer with social links
+- CrystalCard with hover animations
+- FloatingLight background effect
+- Button (solid & outline variants)
+- Story, Mood, Fragrance, Reminder, Journal, Playlist
+
+✅ **Pages**
+- About page with mission and values
+- Contact page with contact form
+
 ## Design
 
 ### Colors
@@ -26,18 +56,60 @@ Amber Lounge is a modern luxury lifestyle website for a Vietnamese premium cryst
 - **Gray:** `#A9A9A9`
 
 ### Elements
-- **Kim (金):** Pearl White - Clarity, Focus
-- **Moc (木):** Emerald Forest - Growth, Nature
-- **Thuy (水):** Midnight Ocean - Peace, Flow
-- **Hoa (火):** Ruby Wine - Passion, Energy
-- **Tho (土):** Amber Honey - Balance, Comfort
+- **Kim (金):** Pearl White `#F5F5F0` - Clarity, Focus
+- **Moc (木):** Emerald Forest `#2D5A4A` - Growth, Nature
+- **Thuy (水):** Midnight Ocean `#1A3A52` - Peace, Flow
+- **Hoa (火):** Ruby Wine `#A83860` - Passion, Energy
+- **Tho (土):** Amber Honey `#B8860B` - Balance, Comfort
+
+## Folder Structure
+
+```
+/app
+  /page.tsx                    # Homepage
+  /(elements)/[element]/       # Dynamic element pages
+    /page.tsx                  # Element page layout
+    /Hero.tsx                  # Element-specific hero
+  /about/                      # About page
+  /contact/                    # Contact page
+  /globals.css                 # Global styles
+  /layout.tsx                  # Root layout
+
+/components
+  Hero.tsx                     # Homepage hero
+  Navbar.tsx                   # Navigation
+  Footer.tsx                   # Footer
+  Story.tsx                    # Story section
+  Mood.tsx                     # Mood display
+  Fragrance.tsx                # Fragrance notes
+  Reminder.tsx                 # Daily reminder
+  Journal.tsx                  # Interactive journal
+  Playlist.tsx                 # Spotify embed
+  CrystalCard.tsx              # Collection card
+  RelatedCollection.tsx        # Related elements
+  Button.tsx                   # Reusable button
+  FloatingLight.tsx            # Background effect
+  Collection.tsx               # Elements grid
+  About.tsx                    # About section
+
+/lib
+  /data
+    elements.ts                # Element data
+
+/public
+  /images
+  /fonts
+
+next.config.ts                 # Next.js config
+tailwind.config.ts             # Tailwind config
+postcss.config.js              # PostCSS config
+tsconfig.json                  # TypeScript config
+```
 
 ## Installation
 
 ```bash
 npm install
-# or
-yarn install
 ```
 
 ## Development
@@ -46,61 +118,33 @@ yarn install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to see the website.
+Open [http://localhost:3000](http://localhost:3000)
 
-## Build
+## Build & Deploy
 
 ```bash
 npm run build
 npm start
 ```
 
-## Project Structure
+## Pages
 
-```
-/app
-  /page.tsx              # Homepage
-  /(elements)/           # Element pages (kim, moc, thuy, hoa, tho)
-  /globals.css           # Global styles
-  /layout.tsx            # Root layout
+- `/` - Homepage
+- `/kim` - Kim element page
+- `/moc` - Moc element page
+- `/thuy` - Thuy element page
+- `/hoa` - Hoa element page
+- `/tho` - Tho element page
+- `/about` - About page
+- `/contact` - Contact page
+- `/journal` - Journal page (TBD)
 
-/components
-  Hero.tsx               # Homepage hero section
-  Navbar.tsx             # Navigation bar
-  Footer.tsx             # Footer
-  Collection.tsx         # Five elements grid
-  CrystalCard.tsx        # Individual element card
-  Button.tsx             # Reusable button component
-  FloatingLight.tsx      # Floating light animation
-  About.tsx              # About section
-  Story.tsx              # Element story section (TBD)
-  Mood.tsx               # Element mood display (TBD)
-  Fragrance.tsx          # Element fragrance notes (TBD)
-  Journal.tsx            # Journal section (TBD)
-  Playlist.tsx           # Spotify playlist embed (TBD)
+## Animations
 
-/lib
-  /data
-    elements.ts          # Element data structure
-
-/public
-  /images                # Image assets
-  /fonts                 # Custom fonts
-
-tailwind.config.ts       # TailwindCSS config
-next.config.ts           # Next.js config
-```
-
-## Features
-
-- ✨ Smooth scroll with Lenis
-- 🎬 GSAP ScrollTrigger animations
-- 💫 Framer Motion transitions
-- 🖼️ Art gallery-inspired design
-- 📱 Fully responsive
-- ♿ Accessibility-focused
-- 🚀 Performance optimized
-- 🌙 Dark mode (default)
+- **GSAP ScrollTrigger** - Scroll-based animations
+- **Framer Motion** - Component transitions & hover effects
+- **Lenis** - Smooth scroll
+- **CSS Keyframes** - Float and glow effects
 
 ## Inspiration
 
@@ -115,22 +159,21 @@ next.config.ts           # Next.js config
 ## Performance Goals
 
 - Lighthouse Score: >95
-- Image optimization with next/image
+- Image optimization
 - Lazy loading
 - Code splitting
 - SEO ready
+- Accessibility optimized
 
-## Next Steps
+## Future Enhancements
 
-- [ ] Create individual element pages
-- [ ] Implement Story component
-- [ ] Implement Mood display
-- [ ] Implement Fragrance notes
-- [ ] Add Journal functionality with local storage
-- [ ] Spotify playlist embed
-- [ ] Image assets and crystal candle visuals
-- [ ] Contact page
-- [ ] SEO optimization
+- [ ] Image assets for crystal candles
+- [ ] E-commerce integration (optional)
+- [ ] Newsletter signup
+- [ ] Blog/Editorial section
+- [ ] Multi-language support (Vietnamese/English)
+- [ ] Analytics
+- [ ] Progressive Web App (PWA)
 
 ---
 
